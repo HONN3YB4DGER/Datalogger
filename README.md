@@ -1,5 +1,7 @@
 # Energiemonitoring Wärmepumpe
 
+**Deutsch** | [English](README.en.md)
+
 IoT-System zur Erfassung und Darstellung des Stromverbrauchs einer Wärmepumpe und ihrer Zusatzheizung. Entstanden als Diplomarbeit im Studiengang Elektrotechniker HF (TEKO Olten).
 
 ![Grafana-Dashboard: Zusammensetzung](docs/images/grafana-zusammensetzung.png)
