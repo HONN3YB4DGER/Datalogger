@@ -72,7 +72,7 @@ Der Arduino sitzt in einem eigenen Gehäuse. Der Raspberry Pi steht im Netzwerks
 
 ![Schema Arduino - MAX485](docs/images/schema-arduino-max485.png)
 
-Beim ersten PCB-Layout waren zwei Verbindungen vertauscht. Die Platine wurde mit Fädeldrähten korrigiert (blau: D4, weiss: D1):
+Beim ersten PCB-Layout waren zwei Verbindungen vertauscht. Die Platine wurde mit Litzen korrigiert (blau: D4, weiss: D1):
 
 ![Modifizierte Adapterplatine](docs/images/adapterplatine-max485.jpg)
 
