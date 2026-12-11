@@ -204,7 +204,7 @@ sudo systemctl enable mosquitto postgresql
 
 ## Lizenz
 
-[TODO]
+[MIT](LICENSE)
 
 ## Autor
 
