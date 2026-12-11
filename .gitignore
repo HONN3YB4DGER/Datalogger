@@ -1,0 +1,35 @@
+# Zugangsdaten (nie committen)
+firmware/include/WiFi_Secrets.h
+firmware/src/WiFi_Secrets.h
+gateway/custom_secrets.py
+.env
+
+# PlatformIO
+.pio/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# KiCad
+**/.history/
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+*.bak
+*.bck
+*-bak
+_autosave-*
+\#auto_saved_files\#
+*.rar
